@@ -1,0 +1,16 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+/build
+/app/build
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+/captures
+.externalNativeBuild
+.cxx
+Glyph-Developer-Kit-main.zip
+Glyph-Developer-Kit-main/
